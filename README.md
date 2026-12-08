@@ -9,7 +9,7 @@ Analyzed City of Toronto Building Permits from 1980-2026 to track permit volume,
 
 Dataset is public under Open Government Licence - Toronto. Downloaded as 1 CSV and imported into Power BI.
 
-![Dashboard](Building%20Permit%20Dashboard.png)
+![Dashboard](Building%20permit%20dashboard%202.png)
 
 ## Key KPIs
 - **Total Permits:** 200K
