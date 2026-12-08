@@ -1,6 +1,6 @@
 # Toronto Building Permit Dashboard | Power BI
 
-Analyzed City of Toronto Building Permits from 1980-2024 to track permit volume, status, and construction value trends over 44 years.
+Analyzed City of Toronto Building Permits from 1980-2026 to track permit volume, status, and construction value trends over 44 years.
 
 ## Data Source
 **City of Toronto Open Data - Building Permits**
@@ -26,6 +26,7 @@ Created a custom Year Bucket column in Power Query / DAX to group 44 years into 
 - 2000 - 2009
 - 2010 - 2019
 - 2020 - 2024
+- 2025 - 2026
 
 This makes it easy to compare construction activity across decades instead of looking at 44 individual years.
 
